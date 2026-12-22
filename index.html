@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090c">
+  <meta name="description" content="Rádio Egotrip — A rádio do eu comigo mesmo.">
+  <title>Rádio Egotrip — A rádio do eu comigo mesmo</title>
+  <style>
+    :root { color-scheme: dark; --bg:#08090c; --panel:#11151b; --cream:#f4ead8; --orange:#f07808; --muted:#aaa39a; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:radial-gradient(ellipse at 50% 12%, #292017 0, #101116 35%, var(--bg) 72%); color:var(--cream); font-family:Arial,Helvetica,sans-serif; display:flex; justify-content:center; }
+    main { width:min(100%, 760px); padding:34px 20px 48px; text-align:center; }
+    .logo { display:block; width:min(100%, 480px); height:auto; margin:0 auto 22px; border-radius:8px; box-shadow:0 18px 60px #0009; }
+    h1 { margin:0; font-size:clamp(1.6rem,5vw,2.6rem); letter-spacing:.16em; font-weight:800; }
+    .tagline { margin:9px 0 28px; color:var(--orange); font-size:.83rem; letter-spacing:.18em; font-weight:700; }
+    .player-card { margin:0 auto; max-width:520px; padding:25px 22px 22px; background:linear-gradient(145deg,#171b22,#0e1116); border:1px solid #35302a; border-radius:16px; box-shadow:0 14px 45px #0008; }
+    .live-label { display:flex; align-items:center; justify-content:center; gap:9px; margin-bottom:17px; color:var(--muted); font-size:.75rem; letter-spacing:.16em; }
+    .dot { width:8px; height:8px; border-radius:50%; background:var(--orange); box-shadow:0 0 12px #f07808; }
+    .cstrEmbed { min-height:90px; display:flex; align-items:center; justify-content:center; }
+    .cstrEmbed a { color:#bcb4a8; font-size:12px; }
+    .hint { margin:17px 0 0; color:#aaa39a; font-size:.83rem; line-height:1.55; }
+    footer { margin-top:30px; color:#716d68; font-size:.72rem; letter-spacing:.08em; }
+    @media (max-width:480px) { main{padding:18px 14px 32px}.player-card{padding:20px 14px}.tagline{font-size:.7rem} }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="egotrip.png" alt="Identidade visual da Rádio Egotrip: Narciso contemplando seu reflexo">
+    <h1>RÁDIO EGOTRIP</h1>
+    <p class="tagline">A RÁDIO DO EU COMIGO MESMO</p>
+    <section class="player-card" aria-label="Player da Rádio Egotrip">
+      <div class="live-label"><span class="dot" aria-hidden="true"></span> PLAYER DA TRANSMISSÃO</div>
+      <div data-type="podcastsPlayer" data-publicToken="405e1447-c6d3-4abc-8b5e-5ffa79d77a3f" data-theme="dark" data-color="e87912" data-channelId="a372452c-78d8-4e80-8ffd-bead610055de" data-rendered="false" class="cstrEmbed">
+        <span>Carregando player…</span>
+      </div>
+      <p class="hint">Quando houver transmissão, pressione PLAY para ouvir.<br>Quando a programação terminar, a rádio ficará temporariamente fora do ar.</p>
+    </section>
+    <footer>RÁDIO EGOTRIP · TRANSMISSÕES EXPERIMENTAIS</footer>
+  </main>
+  <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
+</body>
+</html>
